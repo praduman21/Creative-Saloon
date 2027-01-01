@@ -1,0 +1,1784 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creative Saloon — Saraswati Vihar, MG Road, Gurugram</title>
+  <meta
+    name="description"
+    content="Creative Saloon on MG Road, Saraswati Vihar, Gurugram, Haryana. Explore hair, styling, colour, treatments, skincare, makeup, packages, and WhatsApp booking enquiries."
+  />
+  <meta name="keywords" content="Creative Saloon, Gurugram salon, MG Road salon, Saraswati Vihar beauty salon, hair colour, makeup, skincare" />
+  <meta property="og:title" content="Creative Saloon — MG Road, Gurugram" />
+  <meta property="og:description" content="Hair, styling, colour, treatments, skincare, and makeup at Saraswati Vihar, MG Road, Gurugram." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --bg-ivory: #faf6ef;
+      --bg-beige: #efe6d8;
+      --surface-card: #fffdf9;
+      --espresso: #261912;
+      --espresso-soft: #4a3529;
+      --muted-copy: #6e584a;
+      --gold: #b58d4b;
+      --gold-deep: #8f6b30;
+      --gold-tint: rgba(181, 141, 75, 0.16);
+      --border-hairline: rgba(38, 25, 18, 0.12);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --shadow-soft: 0 12px 32px rgba(38, 25, 18, 0.06);
+      --shadow-hover: 0 18px 42px rgba(38, 25, 18, 0.12);
+      --font-display: "Cormorant Garamond", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      --container-max: 1200px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg-ivory);
+      color: var(--espresso);
+      font-family: var(--font-sans);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: 1.25rem;
+    }
+
+    .demo-tag {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--gold-deep);
+      background: var(--gold-tint);
+      border: 1px solid rgba(181, 141, 75, 0.35);
+      padding: 0.18rem 0.55rem;
+      border-radius: 999px;
+      vertical-align: middle;
+    }
+
+    .demo-banner {
+      background: var(--espresso);
+      color: var(--bg-beige);
+      font-size: 0.82rem;
+      padding: 0.55rem 0;
+      border-bottom: 1px solid rgba(181, 141, 75, 0.3);
+    }
+
+    .demo-banner__inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+
+    .demo-banner strong {
+      color: #e4c389;
+    }
+
+    /* Header & Hamburger Nav */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      background: rgba(250, 246, 239, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 74px;
+      gap: 1rem;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .brand__name {
+      font-family: var(--font-display);
+      font-size: 1.7rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      color: var(--espresso);
+    }
+
+    .brand__sub {
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-deep);
+      font-weight: 600;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 1.35rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--espresso-soft);
+    }
+
+    .nav-links a {
+      position: relative;
+      padding-block: 0.25rem;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold-deep);
+    }
+
+    .nav-actions {
+      display: none;
+    }
+
+    .hamburger {
+      display: inline-flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      width: 44px;
+      height: 44px;
+      background: transparent;
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      padding: 0 10px;
+    }
+
+    .hamburger span {
+      display: block;
+      height: 2px;
+      width: 100%;
+      background: var(--espresso);
+      border-radius: 2px;
+      transition: transform 0.25s ease, opacity 0.25s ease;
+    }
+
+    .hamburger[aria-expanded="true"] span:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+
+    .hamburger[aria-expanded="true"] span:nth-child(2) {
+      opacity: 0;
+    }
+
+    .hamburger[aria-expanded="true"] span:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+
+    .mobile-drawer {
+      display: none;
+      background: var(--bg-ivory);
+      border-bottom: 1px solid var(--border-hairline);
+      padding: 1rem 1.25rem 1.5rem;
+    }
+
+    .mobile-drawer.is-open {
+      display: block;
+    }
+
+    .mobile-drawer ul {
+      list-style: none;
+      margin: 0 0 1rem;
+      padding: 0;
+      display: grid;
+      gap: 0.5rem;
+    }
+
+    .mobile-drawer a {
+      display: block;
+      padding: 0.55rem 0;
+      border-bottom: 1px solid var(--border-hairline);
+      font-weight: 500;
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.85rem 1.5rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.94rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+    }
+
+    .btn--gold {
+      background: var(--gold);
+      color: var(--espresso);
+    }
+
+    .btn--gold:hover {
+      background: #c69d59;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(181, 141, 75, 0.3);
+    }
+
+    .btn--outline-light {
+      background: rgba(250, 246, 239, 0.08);
+      color: var(--bg-ivory);
+      border-color: rgba(250, 246, 239, 0.45);
+    }
+
+    .btn--outline-light:hover {
+      background: rgba(250, 246, 239, 0.18);
+      transform: translateY(-2px);
+    }
+
+    .btn--espresso {
+      background: var(--espresso);
+      color: var(--bg-ivory);
+    }
+
+    .btn--espresso:hover {
+      background: #38251a;
+      transform: translateY(-2px);
+    }
+
+    /* Hero Section */
+    .hero {
+      position: relative;
+      min-height: 78vh;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background: var(--espresso);
+      color: var(--bg-ivory);
+    }
+
+    .hero__media {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+    }
+
+    .hero__media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.45;
+      transform: scale(1.02);
+      transition: transform 6s ease;
+    }
+
+    .hero:hover .hero__media img {
+      transform: scale(1.05);
+    }
+
+    .hero__scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        105deg,
+        rgba(38, 25, 18, 0.92) 0%,
+        rgba(38, 25, 18, 0.72) 55%,
+        rgba(38, 25, 18, 0.42) 100%
+      );
+      z-index: 1;
+    }
+
+    .hero__content {
+      position: relative;
+      z-index: 2;
+      max-width: 680px;
+      padding-block: 4.5rem;
+    }
+
+    .eyebrow {
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: #dfc084;
+      margin-bottom: 0.75rem;
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 5.2vw, 4.1rem);
+      font-weight: 600;
+      line-height: 1.08;
+      margin: 0 0 1.1rem;
+      color: #ffffff;
+    }
+
+    .hero p {
+      font-size: 1.05rem;
+      color: var(--bg-beige);
+      margin: 0 0 1.85rem;
+      max-width: 56ch;
+    }
+
+    .hero__cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.9rem;
+    }
+
+    /* Sections */
+    section {
+      padding-block: clamp(3.5rem, 7vw, 5.75rem);
+    }
+
+    .section--beige {
+      background: var(--bg-beige);
+      border-top: 1px solid var(--border-hairline);
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 2.5rem;
+    }
+
+    .section-header--center {
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    .section-header h2 {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 3.8vw, 3rem);
+      font-weight: 600;
+      line-height: 1.12;
+      margin: 0 0 0.7rem;
+      color: var(--espresso);
+    }
+
+    .section-header p {
+      margin: 0;
+      color: var(--muted-copy);
+    }
+
+    /* About */
+    .about-grid {
+      display: grid;
+      gap: 2.25rem;
+      align-items: center;
+    }
+
+    .about-media {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      border: 1px solid var(--border-hairline);
+    }
+
+    .about-media img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+    }
+
+    .about-points {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+
+    .stat-box {
+      background: var(--surface-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 1rem 1.1rem;
+    }
+
+    .stat-box__label {
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold-deep);
+      font-weight: 700;
+    }
+
+    .stat-box__val {
+      font-weight: 600;
+      font-size: 0.98rem;
+      margin-top: 0.2rem;
+    }
+
+    /* Cards & Grids */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: var(--surface-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+      border-color: rgba(181, 141, 75, 0.45);
+    }
+
+    .card__img-wrap {
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      background: var(--bg-beige);
+    }
+
+    .card__img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .card:hover .card__img-wrap img {
+      transform: scale(1.04);
+    }
+
+    .card__body {
+      padding: 1.35rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .card__title {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      font-weight: 700;
+      margin: 0 0 0.45rem;
+      line-height: 1.15;
+    }
+
+    .card__desc {
+      margin: 0 0 1rem;
+      color: var(--muted-copy);
+      font-size: 0.94rem;
+      flex: 1;
+    }
+
+    .text-link {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--gold-deep);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .text-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Signature Services */
+    .sig-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    .sig-item {
+      background: var(--surface-card);
+      border: 1px solid var(--border-hairline);
+      border-left: 4px solid var(--gold);
+      border-radius: var(--radius-md);
+      padding: 1.25rem 1.4rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 1rem;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .sig-item:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .sig-item h3 {
+      margin: 0 0 0.3rem;
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+    }
+
+    .sig-item p {
+      margin: 0;
+      font-size: 0.92rem;
+      color: var(--muted-copy);
+    }
+
+    /* Portfolio Filter & Gallery */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .filter-btn {
+      padding: 0.5rem 1rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-hairline);
+      background: var(--surface-card);
+      color: var(--espresso-soft);
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn.is-active,
+    .filter-btn:hover {
+      background: var(--espresso);
+      color: var(--bg-ivory);
+      border-color: var(--espresso);
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .gallery-tile {
+      position: relative;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background: var(--espresso);
+      border: 1px solid var(--border-hairline);
+    }
+
+    .gallery-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease, opacity 0.3s ease;
+    }
+
+    .gallery-tile:hover img {
+      transform: scale(1.05);
+      opacity: 0.82;
+    }
+
+    .gallery-tile__caption {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 0.9rem 1rem;
+      background: linear-gradient(transparent, rgba(38, 25, 18, 0.9));
+      color: #fff;
+      font-size: 0.88rem;
+      font-weight: 500;
+    }
+
+    /* Packages */
+    .package-price {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 700;
+      color: var(--espresso);
+      margin-bottom: 0.75rem;
+    }
+
+    .package-price span {
+      display: block;
+      font-family: var(--font-sans);
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--gold-deep);
+      letter-spacing: 0.04em;
+    }
+
+    .package-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1.35rem;
+      display: grid;
+      gap: 0.45rem;
+      font-size: 0.9rem;
+      color: var(--espresso-soft);
+    }
+
+    .package-list li::before {
+      content: "✦ ";
+      color: var(--gold-deep);
+      margin-right: 0.3rem;
+    }
+
+    /* Why Choose Us */
+    .reasons-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.25rem;
+    }
+
+    .reason-card {
+      background: var(--surface-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      padding: 1.4rem;
+    }
+
+    .reason-card__num {
+      font-family: var(--font-display);
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+
+    .reason-card h3 {
+      margin: 0 0 0.4rem;
+      font-size: 1.08rem;
+    }
+
+    .reason-card p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: var(--muted-copy);
+    }
+
+    /* Booking Form */
+    .booking-layout {
+      display: grid;
+      gap: 2rem;
+    }
+
+    .booking-form {
+      background: var(--surface-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      padding: 1.6rem;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    .field label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 600;
+      margin-bottom: 0.35rem;
+      color: var(--espresso);
+    }
+
+    .field input,
+    .field select,
+    .field textarea {
+      width: 100%;
+      padding: 0.72rem 0.85rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid rgba(38, 25, 18, 0.22);
+      background: var(--bg-ivory);
+      color: var(--espresso);
+      font-size: 0.95rem;
+    }
+
+    .field textarea {
+      min-height: 92px;
+      resize: vertical;
+    }
+
+    .form-note {
+      font-size: 0.8rem;
+      color: var(--muted-copy);
+      margin-top: 0.75rem;
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      max-width: 820px;
+      margin-inline: auto;
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    .faq-item {
+      background: var(--surface-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+    }
+
+    .faq-trigger {
+      width: 100%;
+      text-align: left;
+      background: transparent;
+      border: 0;
+      padding: 1.1rem 1.3rem;
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--espresso);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      cursor: pointer;
+    }
+
+    .faq-panel {
+      display: none;
+      padding: 0 1.3rem 1.15rem;
+      color: var(--muted-copy);
+      font-size: 0.94rem;
+    }
+
+    .faq-item.is-open .faq-panel {
+      display: block;
+    }
+
+    .faq-item.is-open .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .faq-icon {
+      font-size: 1.3rem;
+      color: var(--gold-deep);
+      transition: transform 0.2s ease;
+    }
+
+    /* Contact & Map Placeholder */
+    .contact-grid {
+      display: grid;
+      gap: 1.75rem;
+    }
+
+    .contact-card {
+      background: var(--surface-card);
+      border: 1px solid var(--border-hairline);
+      border-radius: var(--radius-lg);
+      padding: 1.6rem;
+    }
+
+    .contact-row {
+      margin-bottom: 1.1rem;
+    }
+
+    .contact-row strong {
+      display: block;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--gold-deep);
+      margin-bottom: 0.2rem;
+    }
+
+    .map-placeholder {
+      min-height: 300px;
+      border-radius: var(--radius-lg);
+      border: 2px dashed rgba(181, 141, 75, 0.55);
+      background:
+        radial-gradient(circle at 20% 20%, rgba(181, 141, 75, 0.14), transparent 55%),
+        var(--bg-beige);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 2rem;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--espresso);
+      color: var(--bg-beige);
+      padding-block: 3rem 2rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      gap: 2rem;
+      padding-bottom: 2rem;
+      border-bottom: 1px solid rgba(250, 246, 239, 0.14);
+    }
+
+    .footer-links {
+      list-style: none;
+      padding: 0;
+      margin: 0.6rem 0 0;
+      display: grid;
+      gap: 0.45rem;
+      font-size: 0.9rem;
+    }
+
+    .footer-links a:hover {
+      color: #dfc084;
+    }
+
+    .social-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-top: 0.75rem;
+    }
+
+    .social-pill {
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      border: 1px solid rgba(223, 192, 132, 0.45);
+      font-size: 0.84rem;
+      color: #dfc084;
+    }
+
+    .social-pill:hover {
+      background: rgba(223, 192, 132, 0.15);
+    }
+
+    .footer-bottom {
+      padding-top: 1.5rem;
+      font-size: 0.82rem;
+      color: rgba(239, 230, 216, 0.75);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+
+    /* Floating WhatsApp Button */
+    .wa-float {
+      position: fixed;
+      right: 1.15rem;
+      bottom: 1.15rem;
+      z-index: 950;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      background: #1f6f4a;
+      color: #ffffff;
+      padding: 0.8rem 1.15rem;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.24);
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .wa-float:hover {
+      transform: translateY(-3px);
+      background: #258458;
+    }
+
+    /* Tablet & Desktop Breakpoints */
+    @media (min-width: 640px) {
+      .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .sig-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .form-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .field--full {
+        grid-column: 1 / -1;
+      }
+    }
+
+    @media (min-width: 960px) {
+      .hamburger {
+        display: none;
+      }
+      .mobile-drawer {
+        display: none !important;
+      }
+      .nav-links,
+      .nav-actions {
+        display: flex;
+      }
+      .about-grid {
+        grid-template-columns: 1fr 1.1fr;
+      }
+      .cards-grid--3 {
+        grid-template-columns: repeat(3, 1fr);
+      }
+      .booking-layout {
+        grid-template-columns: 1.35fr 0.65fr;
+        align-items: start;
+      }
+      .contact-grid {
+        grid-template-columns: 1fr 1.15fr;
+      }
+      .footer-grid {
+        grid-template-columns: 1.4fr 1fr 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="demo-banner" role="region" aria-label="Demo placeholder notice">
+    <div class="container demo-banner__inner">
+      <span><strong>DEMO TEMPLATE:</strong> Sample salon copy, services, prices, FAQs, and hours are placeholders — edit before launch.</span>
+      <span>Listed Phone: <strong>+91 97182 36434</strong></span>
+    </div>
+  </div>
+
+  <!-- 1. Header & Home Navigation -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="#home" class="brand" aria-label="Creative Saloon Home">
+        <span class="brand__name" data-editable="salon-name">Creative Saloon</span>
+        <span class="brand__sub" data-editable="salon-location-tag">MG Road, Gurugram</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#signature">Signature</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#packages">Packages</a></li>
+          <li><a href="#faq">FAQs</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#book" class="btn btn--gold">Book Appointment</a>
+      </div>
+
+      <button
+        type="button"
+        class="hamburger"
+        id="hamburgerBtn"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <ul>
+        <li><a href="#about">About Creative Saloon</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#signature">Signature Services</a></li>
+        <li><a href="#portfolio">Portfolio Gallery</a></li>
+        <li><a href="#packages">Packages &amp; Offers</a></li>
+        <li><a href="#faq">FAQs</a></li>
+        <li><a href="#contact">Contact &amp; Map</a></li>
+      </ul>
+      <a href="#book" class="btn btn--gold" style="width:100%;">Book Appointment</a>
+    </div>
+  </header>
+
+  <!-- 1. Home Hero Banner -->
+  <main id="home">
+    <section class="hero" aria-labelledby="heroHeading">
+      <div class="hero__media">
+        <img
+          src="https://images.fresha.com/fresha-cms/image_9fe0f2b588.png?f_width=3840&f_quality=75"
+          alt="Warmly lit hair and beauty salon interior with styling stations"
+        />
+      </div>
+      <div class="hero__scrim"></div>
+      <div class="container hero__content">
+        <div class="eyebrow" data-editable="hero-eyebrow">Saraswati Vihar · MG Road · Gurugram, Haryana</div>
+        <h1 id="heroHeading" data-editable="hero-title">Refined Hair, Colour &amp; Beauty Craft on MG Road.</h1>
+        <p data-editable="hero-subtitle">
+          A calm, modern salon space designed for tailored haircuts, dimensional colour, restorative treatments,
+          skincare, and event makeup. <span class="demo-tag">Demo Copy</span>
+        </p>
+        <div class="hero__cta-row">
+          <a href="#book" class="btn btn--gold">Book Appointment</a>
+          <a href="#services" class="btn btn--outline-light">Explore Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Creative Saloon -->
+    <section id="about" aria-labelledby="aboutHeading">
+      <div class="container about-grid">
+        <div class="about-media">
+          <img
+            src="https://image.made-in-china.com/2f0j00RkFolGqWJpzu/Factory-Wholesale-Modern-Design-Luxury-Barber-Beauty-Salon-Furniture-Gold-Mirrors-Styling-Station-with-LED.webp"
+            alt="Modern salon styling chairs and framed mirrors"
+          />
+        </div>
+        <div>
+          <div class="eyebrow">About Us</div>
+          <h2 id="aboutHeading" style="font-family:var(--font-display);font-size:clamp(2rem,3.6vw,2.85rem);margin:0 0 0.8rem;line-height:1.12;">
+            About <span data-editable="about-brand">Creative Saloon</span>
+          </h2>
+          <p data-editable="about-p1" style="color:var(--espresso-soft);margin:0 0 0.9rem;">
+            Located in Saraswati Vihar along MG Road in Gurugram, Creative Saloon brings together everyday grooming,
+            custom styling, colour work, and skin care in an unhurried setting.
+            <span class="demo-tag">Demo Description</span>
+          </p>
+          <p data-editable="about-p2" style="color:var(--muted-copy);margin:0;">
+            Replace this placeholder story with your salon's founding background, hygiene standards, and brand philosophy.
+            (No staff names or fabricated customer reviews are included.)
+          </p>
+
+          <div class="about-points">
+            <div class="stat-box">
+              <div class="stat-box__label">Location</div>
+              <div class="stat-box__val" data-editable="about-loc">Saraswati Vihar, MG Road, Gurugram</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-box__label">Hours <span class="demo-tag">Demo</span></div>
+              <div class="stat-box__val" data-editable="about-hours">Edit before publishing</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-box__label">Phone</div>
+              <div class="stat-box__val">+91 97182 36434</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Services Section (Editable Cards) -->
+    <section id="services" class="section--beige" aria-labelledby="servicesHeading">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">Core Menu <span class="demo-tag">Editable Demo Cards</span></div>
+          <h2 id="servicesHeading">Salon Services</h2>
+          <p>
+            Six core categories ready for your live menu. Edit titles, descriptions, and imagery directly in the
+            <code>data-editable</code> slots.
+          </p>
+        </div>
+
+        <div class="cards-grid cards-grid--3" id="editableServicesGrid">
+          <article class="card">
+            <div class="card__img-wrap">
+              <img
+                src="https://plumnsugar.com/wp-content/themes/plum-sugar/assets/photos/colour-balayage.jpg"
+                alt="Styled hair layers and soft waves in salon"
+              />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title" data-editable="svc-1-title">Haircuts</h3>
+              <p class="card__desc" data-editable="svc-1-desc">
+                Precision cuts tailored to face shape, texture, and daily maintenance. [Demo placeholder text]
+              </p>
+              <a href="#book" class="text-link" data-service-select="Haircuts">Enquire about Haircuts →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__img-wrap">
+              <img
+                src="https://plumnsugar.com/wp-content/themes/plum-sugar/assets/photos/colour-balayage.jpg"
+                alt="Blowout and event hair styling finish"
+              />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title" data-editable="svc-2-title">Styling</h3>
+              <p class="card__desc" data-editable="svc-2-desc">
+                Smooth blowouts, waves, updos, and occasion finishes for workdays or celebrations. [Demo placeholder text]
+              </p>
+              <a href="#book" class="text-link" data-service-select="Styling">Enquire about Styling →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__img-wrap">
+              <img
+                src="https://plumnsugar.com/wp-content/themes/plum-sugar/assets/photos/colour-balayage.jpg"
+                alt="Dimensional hair colour and balayage tones"
+              />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title" data-editable="svc-3-title">Colouring</h3>
+              <p class="card__desc" data-editable="svc-3-desc">
+                Root touch-ups, global shades, highlights, and dimensional colour blending. [Demo placeholder text]
+              </p>
+              <a href="#book" class="text-link" data-service-select="Colouring">Enquire about Colouring →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__img-wrap">
+              <img
+                src="https://images.fresha.com/fresha-cms/image_9fe0f2b588.png?f_width=3840&f_quality=75"
+                alt="Calm salon wash and treatment lounge"
+              />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title" data-editable="svc-4-title">Hair Treatments</h3>
+              <p class="card__desc" data-editable="svc-4-desc">
+                Deep conditioning, bond repair, and scalp care rituals to restore softness and shine. [Demo placeholder text]
+              </p>
+              <a href="#book" class="text-link" data-service-select="Hair Treatments">Enquire about Hair Treatments →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__img-wrap">
+              <img
+                src="https://www.khoobsurat.in/uploaded-files/blog/images/Why-Choose-The-Best-Bridal-Makeup-Artist-in-Delhi-for-Your-Big-Day49.jpg"
+                alt="Skincare and radiant complexion preparation"
+              />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title" data-editable="svc-5-title">Skincare</h3>
+              <p class="card__desc" data-editable="svc-5-desc">
+                Hydrating facials, gentle exfoliation, and skin-prep routines suited to your skin type. [Demo placeholder text]
+              </p>
+              <a href="#book" class="text-link" data-service-select="Skincare">Enquire about Skincare →</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__img-wrap">
+              <img
+                src="https://www.khoobsurat.in/uploaded-files/blog/images/Why-Choose-The-Best-Bridal-Makeup-Artist-in-Delhi-for-Your-Big-Day49.jpg"
+                alt="Editorial and occasion makeup look"
+              />
+            </div>
+            <div class="card__body">
+              <h3 class="card__title" data-editable="svc-6-title">Makeup</h3>
+              <p class="card__desc" data-editable="svc-6-desc">
+                Soft daytime glam, party looks, and bridal or festive makeup consultations. [Demo placeholder text]
+              </p>
+              <a href="#book" class="text-link" data-service-select="Makeup">Enquire about Makeup →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Signature Services -->
+    <section id="signature" aria-labelledby="signatureHeading">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">Featured Highlights <span class="demo-tag">Demo Sample</span></div>
+          <h2 id="signatureHeading">Signature Services</h2>
+          <p>Highlight your house specialties here. Replace these sample items with verified salon signature offerings.</p>
+        </div>
+
+        <div class="sig-grid">
+          <div class="sig-item">
+            <div>
+              <h3 data-editable="sig-1-title">Dimensional Balayage &amp; Gloss <span class="demo-tag">Demo</span></h3>
+              <p data-editable="sig-1-desc">Soft hand-painted dimension paired with a shine-boosting toner. Replace with actual service details.</p>
+            </div>
+            <a href="#book" class="text-link" data-service-select="Signature Balayage & Gloss">Book →</a>
+          </div>
+
+          <div class="sig-item">
+            <div>
+              <h3 data-editable="sig-2-title">Restorative Hair &amp; Scalp Ritual <span class="demo-tag">Demo</span></h3>
+              <p data-editable="sig-2-desc">Targeted moisture and strengthening care for stressed or colour-treated strands. Replace with actual details.</p>
+            </div>
+            <a href="#book" class="text-link" data-service-select="Signature Hair & Scalp Ritual">Book →</a>
+          </div>
+
+          <div class="sig-item">
+            <div>
+              <h3 data-editable="sig-3-title">Luminous Skin Prep &amp; Facial <span class="demo-tag">Demo</span></h3>
+              <p data-editable="sig-3-desc">Cleanse, hydration, and soothing massage tailored ahead of major events. Replace with actual details.</p>
+            </div>
+            <a href="#book" class="text-link" data-service-select="Signature Skin Prep & Facial">Book →</a>
+          </div>
+
+          <div class="sig-item">
+            <div>
+              <h3 data-editable="sig-4-title">Occasion &amp; Bridal Makeup Edit <span class="demo-tag">Demo</span></h3>
+              <p data-editable="sig-4-desc">Balanced complexion and eye styling planned around lighting and attire. Replace with actual details.</p>
+            </div>
+            <a href="#book" class="text-link" data-service-select="Signature Occasion Makeup">Book →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Portfolio Gallery -->
+    <section id="portfolio" class="section--beige" aria-labelledby="portfolioHeading">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">Visual Showcase <span class="demo-tag">HD Demo Photos</span></div>
+          <h2 id="portfolioHeading">Portfolio Gallery</h2>
+          <p>Sample salon and beauty imagery for layout preview. Swap with your own high-resolution client work.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter gallery by category">
+          <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="hair">Hair &amp; Colour</button>
+          <button type="button" class="filter-btn" data-filter="makeup">Makeup &amp; Skin</button>
+          <button type="button" class="filter-btn" data-filter="interior">Salon Space</button>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <figure class="gallery-tile" data-category="hair">
+            <img
+              src="https://plumnsugar.com/wp-content/themes/plum-sugar/assets/photos/colour-balayage.jpg"
+              alt="Soft textured waves and colour tones"
+              loading="lazy"
+            />
+            <figcaption class="gallery-tile__caption">Soft Waves &amp; Colour · Demo</figcaption>
+          </figure>
+
+          <figure class="gallery-tile" data-category="makeup">
+            <img
+              src="https://www.khoobsurat.in/uploaded-files/blog/images/Why-Choose-The-Best-Bridal-Makeup-Artist-in-Delhi-for-Your-Big-Day49.jpg"
+              alt="Bridal and festive makeup styling"
+              loading="lazy"
+            />
+            <figcaption class="gallery-tile__caption">Bridal &amp; Festive Look · Demo</figcaption>
+          </figure>
+
+          <figure class="gallery-tile" data-category="interior">
+            <img
+              src="https://images.fresha.com/fresha-cms/image_9fe0f2b588.png?f_width=3840&f_quality=75"
+              alt="Warm lighting across salon stations"
+              loading="lazy"
+            />
+            <figcaption class="gallery-tile__caption">Warm Studio Lighting · Demo</figcaption>
+          </figure>
+
+          <figure class="gallery-tile" data-category="interior">
+            <img
+              src="https://image.made-in-china.com/2f0j00RkFolGqWJpzu/Factory-Wholesale-Modern-Design-Luxury-Barber-Beauty-Salon-Furniture-Gold-Mirrors-Styling-Station-with-LED.webp"
+              alt="Modern styling chairs and gold-accented mirrors"
+              loading="lazy"
+            />
+            <figcaption class="gallery-tile__caption">Styling Stations · Demo</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Packages and Offers (Editable Prices) -->
+    <section id="packages" aria-labelledby="packagesHeading">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">Editable Pricing <span class="demo-tag">Demo Prices Only</span></div>
+          <h2 id="packagesHeading">Packages &amp; Offers</h2>
+          <p>
+            All prices below are <strong>illustrative demo placeholders</strong>. Update amounts, inclusions, and offer
+            validity before publishing.
+          </p>
+        </div>
+
+        <div class="cards-grid cards-grid--3">
+          <article class="card">
+            <div class="card__body">
+              <div class="eyebrow" style="margin-bottom:0.35rem;">Starter Edit</div>
+              <h3 class="card__title" data-editable="pkg-1-name">Everyday Refresh <span class="demo-tag">Demo</span></h3>
+              <div class="package-price" data-editable="pkg-1-price">
+                ₹1,499*
+                <span>[DEMO PRICE — EDIT BEFORE LIVE]</span>
+              </div>
+              <ul class="package-list">
+                <li data-editable="pkg-1-i1">Consultation &amp; tailored haircut</li>
+                <li data-editable="pkg-1-i2">Relaxing wash &amp; blow-dry finish</li>
+                <li data-editable="pkg-1-i3">Sample offer note — replace with real terms</li>
+              </ul>
+              <a href="#book" class="btn btn--espresso" data-service-select="Package: Everyday Refresh (Demo)">Select Package</a>
+            </div>
+          </article>
+
+          <article class="card" style="border-color:var(--gold);">
+            <div class="card__body">
+              <div class="eyebrow" style="margin-bottom:0.35rem;">Colour &amp; Care</div>
+              <h3 class="card__title" data-editable="pkg-2-name">Radiance &amp; Repair <span class="demo-tag">Demo</span></h3>
+              <div class="package-price" data-editable="pkg-2-price">
+                ₹3,999*
+                <span>[DEMO PRICE — EDIT BEFORE LIVE]</span>
+              </div>
+              <ul class="package-list">
+                <li data-editable="pkg-2-i1">Colour touch-up or gloss service</li>
+                <li data-editable="pkg-2-i2">Deep conditioning treatment</li>
+                <li data-editable="pkg-2-i3">Replace inclusions &amp; validity dates</li>
+              </ul>
+              <a href="#book" class="btn btn--gold" data-service-select="Package: Radiance & Repair (Demo)">Select Package</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__body">
+              <div class="eyebrow" style="margin-bottom:0.35rem;">Events &amp; Celebrations</div>
+              <h3 class="card__title" data-editable="pkg-3-name">Occasion Glow <span class="demo-tag">Demo</span></h3>
+              <div class="package-price" data-editable="pkg-3-price">
+                ₹5,499*
+                <span>[DEMO PRICE — EDIT BEFORE LIVE]</span>
+              </div>
+              <ul class="package-list">
+                <li data-editable="pkg-3-i1">Skin prep facial &amp; event makeup</li>
+                <li data-editable="pkg-3-i2">Styled hair updo or soft waves</li>
+                <li data-editable="pkg-3-i3">Replace inclusions &amp; add-on terms</li>
+              </ul>
+              <a href="#book" class="btn btn--espresso" data-service-select="Package: Occasion Glow (Demo)">Select Package</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Why Choose Us -->
+    <section id="why-us" class="section--beige" aria-labelledby="whyHeading">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">The Experience <span class="demo-tag">Editable Copy</span></div>
+          <h2 id="whyHeading">Why Choose Creative Saloon</h2>
+          <p>Sample highlights for your MG Road, Gurugram studio—customize to match your actual operations.</p>
+        </div>
+
+        <div class="reasons-grid">
+          <div class="reason-card">
+            <div class="reason-card__num">01</div>
+            <h3>Convenient MG Road Access</h3>
+            <p>Situated at Saraswati Vihar along MG Road in Gurugram for easy local visits.</p>
+          </div>
+          <div class="reason-card">
+            <div class="reason-card__num">02</div>
+            <h3>Tailored Consultations</h3>
+            <p>Every session starts with listening to your hair texture, skin needs, and routine.</p>
+          </div>
+          <div class="reason-card">
+            <div class="reason-card__num">03</div>
+            <h3>Clean &amp; Calm Setting</h3>
+            <p>Warm ivory, beige, and gold interiors designed for comfort and tidy station hygiene.</p>
+          </div>
+          <div class="reason-card">
+            <div class="reason-card__num">04</div>
+            <h3>Direct Booking Enquiries</h3>
+            <p>Request preferred dates and times quickly via the form or listed phone line.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Appointment Enquiry Form (WhatsApp Pre-Filled) -->
+    <section id="book" aria-labelledby="bookHeading">
+      <div class="container booking-layout">
+        <div>
+          <div class="eyebrow">Request a Slot</div>
+          <h2 id="bookHeading" style="font-family:var(--font-display);font-size:clamp(2rem,3.6vw,2.85rem);margin:0 0 0.6rem;line-height:1.12;">
+            Appointment Enquiry
+          </h2>
+          <p style="color:var(--muted-copy);margin:0 0 1.5rem;">
+            Fill in your details below to open WhatsApp with a pre-filled enquiry message to
+            <strong>+91 97182 36434</strong>.
+          </p>
+
+          <form class="booking-form" id="bookingForm" novalidate>
+            <div class="form-grid">
+              <div class="field">
+                <label for="clientName">Your Name *</label>
+                <input type="text" id="clientName" name="name" placeholder="Enter your full name" required />
+              </div>
+
+              <div class="field">
+                <label for="clientMobile">Mobile Number *</label>
+                <input type="tel" id="clientMobile" name="mobile" placeholder="+91 9XXXXXXXXX" required />
+              </div>
+
+              <div class="field">
+                <label for="serviceSelect">Service / Package *</label>
+                <select id="serviceSelect" name="service" required>
+                  <option value="">Choose a service</option>
+                  <option value="Haircuts">Haircuts</option>
+                  <option value="Styling">Styling</option>
+                  <option value="Colouring">Colouring</option>
+                  <option value="Hair Treatments">Hair Treatments</option>
+                  <option value="Skincare">Skincare</option>
+                  <option value="Makeup">Makeup</option>
+                  <option value="Package: Everyday Refresh (Demo)">Package: Everyday Refresh (Demo)</option>
+                  <option value="Package: Radiance & Repair (Demo)">Package: Radiance &amp; Repair (Demo)</option>
+                  <option value="Package: Occasion Glow (Demo)">Package: Occasion Glow (Demo)</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="preferredDate">Preferred Date *</label>
+                <input type="date" id="preferredDate" name="date" required />
+              </div>
+
+              <div class="field">
+                <label for="preferredTime">Preferred Time *</label>
+                <input type="time" id="preferredTime" name="time" required />
+              </div>
+
+              <div class="field">
+                <label for="enquiryMessage">Message / Notes</label>
+                <textarea
+                  id="enquiryMessage"
+                  name="message"
+                  placeholder="Share hair length, occasion details, or questions..."
+                ></textarea>
+              </div>
+
+              <div class="field field--full">
+                <button type="submit" class="btn btn--gold" style="width:100%;">
+                  Send Enquiry via WhatsApp
+                </button>
+              </div>
+            </div>
+
+            <p id="formFeedback" class="form-note" role="status" aria-live="polite">
+              Note: Confirm that <strong>+91 97182 36434</strong> is WhatsApp-enabled before relying on WhatsApp enquiries live.
+            </p>
+          </form>
+        </div>
+
+        <aside class="contact-card" aria-label="Booking guidance">
+          <div class="eyebrow">Before You Send</div>
+          <h3 style="font-family:var(--font-display);font-size:1.6rem;margin:0 0 0.75rem;">How Enquiries Work</h3>
+          <p style="color:var(--muted-copy);font-size:0.92rem;margin:0 0 1rem;">
+            Submitting the form formats your name, mobile number, selected service, date, time, and message into a
+            WhatsApp message for <strong>+91 97182 36434</strong>.
+          </p>
+          <p style="color:var(--muted-copy);font-size:0.92rem;margin:0;">
+            Slot availability and final pricing are confirmed directly with the salon.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 9. FAQs -->
+    <section id="faq" class="section--beige" aria-labelledby="faqHeading">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <div class="eyebrow">Common Questions <span class="demo-tag">Demo FAQs</span></div>
+          <h2 id="faqHeading">Frequently Asked Questions</h2>
+          <p>Sample questions and placeholders—replace with answers verified by Creative Saloon.</p>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Where is Creative Saloon located?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Creative Saloon is located in Saraswati Vihar, along MG Road in Gurugram, Haryana, India.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Are the prices shown on this page final? <span class="demo-tag">Demo</span></span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              No. All package prices in this template are sample demo placeholders and must be replaced with current
+              salon rates and terms before going live.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How do I book an appointment?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Use the Appointment Enquiry form above to prepare a WhatsApp message to +91 97182 36434 (once confirmed
+              WhatsApp-enabled) or call the listed phone number directly.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>What are the salon's operating hours? <span class="demo-tag">Demo</span></span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              Operating hours are marked as editable placeholders here—update with verified opening and closing times
+              before launch.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Contact Details & Map Placeholder -->
+    <section id="contact" aria-labelledby="contactHeading">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">Visit Us</div>
+          <h2 id="contactHeading">Contact &amp; Location</h2>
+          <p>Saraswati Vihar, MG Road, Gurugram, Haryana, India.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-row">
+              <strong>Salon Name</strong>
+              <span data-editable="contact-name">Creative Saloon</span>
+            </div>
+            <div class="contact-row">
+              <strong>Address</strong>
+              <span data-editable="contact-address">Saraswati Vihar, MG Road, Gurugram, Haryana, India</span>
+            </div>
+            <div class="contact-row">
+              <strong>Publicly Listed Phone</strong>
+              <a href="tel:+919718236434" style="font-weight:600;color:var(--gold-deep);">+91 97182 36434</a>
+            </div>
+            <div class="contact-row" style="margin-bottom:0;">
+              <strong>Working Hours <span class="demo-tag">Demo</span></strong>
+              <span data-editable="contact-hours">Add verified daily hours before publishing</span>
+            </div>
+          </div>
+
+          <div class="map-placeholder" aria-label="Interactive map placeholder for Saraswati Vihar, MG Road, Gurugram">
+            <div class="eyebrow" style="margin-bottom:0.4rem;">Map Embed Placeholder</div>
+            <h3 style="font-family:var(--font-display);font-size:1.7rem;margin:0 0 0.45rem;">
+              Saraswati Vihar, MG Road, Gurugram
+            </h3>
+            <p style="max-width:44ch;color:var(--muted-copy);font-size:0.9rem;margin:0 0 1.1rem;">
+              Insert your Google Maps iframe or pinpoint link for Creative Saloon here when deploying.
+            </p>
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Saraswati+Vihar+MG+Road+Gurugram+Haryana"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--espresso"
+            >
+              Open Location Search
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 11. Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand__name" style="color:#fff;">Creative Saloon</div>
+          <p style="font-size:0.9rem;margin:0.5rem 0 0;max-width:38ch;">
+            Saraswati Vihar, MG Road, Gurugram, Haryana, India · Phone: +91 97182 36434
+          </p>
+          <div class="social-row" aria-label="Social media links">
+            <a href="#contact" class="social-pill" data-editable="social-ig">Instagram (Add Link)</a>
+            <a href="#contact" class="social-pill" data-editable="social-fb">Facebook (Add Link)</a>
+            <a href="#contact" class="social-pill" data-editable="social-yt">YouTube (Add Link)</a>
+          </div>
+        </div>
+
+        <div>
+          <strong style="color:#dfc084;font-size:0.82rem;letter-spacing:0.1em;text-transform:uppercase;">Quick Links</strong>
+          <ul class="footer-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#packages">Packages</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <strong style="color:#dfc084;font-size:0.82rem;letter-spacing:0.1em;text-transform:uppercase;">Enquiries</strong>
+          <ul class="footer-links">
+            <li><a href="#book">Book Appointment</a></li>
+            <li><a href="#faq">FAQs</a></li>
+            <li><a href="tel:+919718236434">+91 97182 36434</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="yearSpan"></span> Creative Saloon. Replace demo content before launch.</span>
+        <span>Saraswati Vihar, MG Road, Gurugram</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    href="#book"
+    class="wa-float"
+    id="floatingWhatsApp"
+    aria-label="Enquire on WhatsApp about Creative Saloon"
+  >
+    <span>WhatsApp Enquiry</span>
+  </a>
+
+  <script>
+    (function () {
+      const WHATSAPP_NUMBER = "919718236434"; // +91 97182 36434 (verify WhatsApp activation before launch)
+
+      document.getElementById("yearSpan").textContent = String(new Date().getFullYear());
+
+      // Mobile hamburger toggle
+      const hamburgerBtn = document.getElementById("hamburgerBtn");
+      const mobileDrawer = document.getElementById("mobileDrawer");
+
+      hamburgerBtn.addEventListener("click", () => {
+        const expanded = hamburgerBtn.getAttribute("aria-expanded") === "true";
+        hamburgerBtn.setAttribute("aria-expanded", String(!expanded));
+        mobileDrawer.classList.toggle("is-open", !expanded);
+      });
+
+      mobileDrawer.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          hamburgerBtn.setAttribute("aria-expanded", "false");
+          mobileDrawer.classList.remove("is-open");
+        });
+      });
+
+      // Pre-select service/package when clicking card/row CTAs
+      const serviceSelect = document.getElementById("serviceSelect");
+      document.querySelectorAll("[data-service-select]").forEach((el) => {
+        el.addEventListener("click", () => {
+          const val = el.getAttribute("data-service-select");
+          if (!val) return;
+          const hasOption = Array.from(serviceSelect.options).some((opt) => opt.value === val);
+          if (!hasOption) {
+            const customOpt = new Option(val, val);
+            serviceSelect.add(customOpt);
+          }
+          serviceSelect.value = val;
+        });
+      });
+
+      // Portfolio gallery filter
+      const filterBtns = document.querySelectorAll(".filter-btn");
+      const galleryTiles = document.querySelectorAll(".gallery-tile");
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          filterBtns.forEach((b) => b.classList.remove("is-active"));
+          btn.classList.add("is-active");
+          const filter = btn.getAttribute("data-filter");
+          galleryTiles.forEach((tile) => {
+            const cat = tile.getAttribute("data-category");
+            tile.style.display = filter === "all" || cat === filter ? "" : "none";
+          });
+        });
+      });
+
+      // FAQ accordion
+      document.querySelectorAll(".faq-trigger").forEach((trigger) => {
+        trigger.addEventListener("click", () => {
+          const item = trigger.closest(".faq-item");
+          const isOpen = item.classList.contains("is-open");
+          item.classList.toggle("is-open", !isOpen);
+          trigger.setAttribute("aria-expanded", String(!isOpen));
+        });
+      });
+
+      // Booking form -> pre-filled WhatsApp enquiry
+      const bookingForm = document.getElementById("bookingForm");
+      const feedbackEl = document.getElementById("formFeedback");
+
+      function buildWhatsAppUrl(payload) {
+        const lines = [
+          "Hello Creative Saloon (Saraswati Vihar, MG Road, Gurugram), I would like to enquire about an appointment:",
+          `Name: ${payload.name}`,
+          `Mobile: ${payload.mobile}`,
+          `Service: ${payload.service}`,
+          `Preferred Date: ${payload.date}`,
+          `Preferred Time: ${payload.time}`,
+          payload.message ? `Message: ${payload.message}` : "Message: -"
+        ];
+        return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
+      }
+
+      bookingForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const name = document.getElementById("clientName").value.trim();
+        const mobile = document.getElementById("clientMobile").value.trim();
+        const service = serviceSelect.value.trim();
+        const date = document.getElementById("preferredDate").value.trim();
+        const time = document.getElementById("preferredTime").value.trim();
+        const message = document.getElementById("enquiryMessage").value.trim();
+
+        if (!name || !mobile || !service || !date || !time) {
+          feedbackEl.textContent = "Please complete Name, Mobile Number, Service, Date, and Time before sending.";
+          return;
+        }
+
+        const url = buildWhatsAppUrl({ name, mobile, service, date, time, message });
+        feedbackEl.innerHTML =
+          `Prepared WhatsApp enquiry for <strong>+91 97182 36434</strong> (ensure this number is WhatsApp-enabled). ` +
+          `<a href="${url}" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;font-weight:600;">Open WhatsApp if not launched</a>`;
+        window.open(url, "_blank", "noopener,noreferrer");
+      });
+
+      document.getElementById("floatingWhatsApp").addEventListener("click", (e) => {
+        const name = document.getElementById("clientName").value.trim();
+        const service = serviceSelect.value.trim();
+        if (name || service) {
+          e.preventDefault();
+          const url = buildWhatsAppUrl({
+            name: name || "Guest",
+            mobile: document.getElementById("clientMobile").value.trim() || "Not provided",
+            service: service || "General Salon Enquiry",
+            date: document.getElementById("preferredDate").value.trim() || "Flexible",
+            time: document.getElementById("preferredTime").value.trim() || "Flexible",
+            message: document.getElementById("enquiryMessage").value.trim()
+          });
+          window.open(url, "_blank", "noopener,noreferrer");
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
